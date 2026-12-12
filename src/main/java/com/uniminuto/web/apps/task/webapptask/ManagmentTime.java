@@ -16,4 +16,9 @@ public class ManagmentTime {
         int difday = (int) (difTime / (1000 * 60 * 60 * 24));
         return difday;
     }
+    public int datePlus(Date date1, Date date2){
+        long difTime = date2.getTime()+date1.getTime();
+        int difday = (int) (difTime / (1000 * 60 * 60 * 24));
+        return difday;
+    }
 }
